@@ -1,0 +1,52 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+**/vendor/
+node_modules/
+
+# Runtime files
+**/writable/cache/*
+**/writable/logs/*
+**/writable/session/*
+**/writable/uploads/*
+**/writable/debugbar/*
+
+# Keep framework directories available after cloning
+**/writable/*
+!**/writable/.htaccess
+!**/writable/index.html
+!**/writable/cache/
+!**/writable/cache/index.html
+!**/writable/logs/
+!**/writable/logs/index.html
+!**/writable/session/
+!**/writable/session/index.html
+!**/writable/uploads/
+!**/writable/uploads/index.html
+!**/writable/debugbar/
+!**/writable/debugbar/index.html
+
+# IDE and OS
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and test artifacts
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+coverage/
+**/build/
+.phpunit.cache/
+.phpunit.result.cache
+chrome-profile/
+browser-profile/
+test-results/
