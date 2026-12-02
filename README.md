@@ -1,5 +1,7 @@
 # Proyek PBKK Pertemuan 11 · ShopEase Authentication System (CodeIgniter 4)
 
+VERY ARDIANSYAH (5025241026)
+
 ## Ringkasan Pengumpulan
 
 Repositori ini berisi implementasi lengkap **Hands-On Lab: Authentication System menggunakan CodeIgniter 4** pada aplikasi toko online **ShopEase** (**CodeIgniter 4.7.6**, **MySQL `db_shopease`**, dan **Bootstrap 5.3.9**). Modul mencakup registrasi akun pelanggan, validasi input, hashing kata sandi, proses login, regenerasi session ID, pengalihan halaman berdasarkan peran (`customer`, `admin`, `operator`), pembatasan akses rute dengan `AuthFilter`, proteksi CSRF, pembatasan percobaan login (*rate limiting*), serta logout.
